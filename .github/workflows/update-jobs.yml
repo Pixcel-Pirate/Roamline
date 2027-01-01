@@ -40,7 +40,7 @@ jobs:
           USAJOBS_KEY: ${{ secrets.USAJOBS_KEY }}
           SEARCH_ZIPS: ${{ vars.SEARCH_ZIPS }}
           SEARCH_RADIUS_MILES: ${{ vars.SEARCH_RADIUS_MILES }}
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: docs
 
